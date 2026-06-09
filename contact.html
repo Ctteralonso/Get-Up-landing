@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GET UP | Contacto</title>
+    <meta name="description" content="Contáctanos para agendar tu evaluación o conocer más sobre nuestros programas de entrenamiento privado y bienestar corporativo en Reñaca." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="logo">GET <span>UP</span></a>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/gym.html">Gym</a></li>
+          <li><a href="/companies.html">Companies</a></li>
+          <li><a href="/podcast.html">Podcast</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/contact.html" class="active">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/gym.html">Gym</a></li>
+        <li><a href="/companies.html">Companies</a></li>
+        <li><a href="/podcast.html">Podcast</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Hero -->
+    <header class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <h1 class="fade-in">Conversemos sobre tus <span>Objetivos</span></h1>
+        <p class="fade-in">Agenda tu visita de reconocimiento o resuelve cualquier duda con nuestro equipo de atención.</p>
+      </div>
+      <div class="bg-text">CONTACT</div>
+    </header>
+
+    <section class="section contact-section" style="padding-top: 0; margin-top: -5rem; position: relative; z-index: 10;">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info glass-panel fade-in">
+            <h2>Ponte en <span>Contacto</span></h2>
+            <p style="color: var(--color-light-gray); margin-bottom: 3rem; line-height: 1.6;">Estamos ubicados en el sector más exclusivo de Reñaca. Para asegurar la calidad de la atención, trabajamos exclusivamente con cita previa.</p>
+            
+            <div class="info-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <h4>Nuestra Ubicación</h4>
+                <p>Edmundo Eluchan 807<br/>Reñaca, Viña del Mar, Chile</p>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <i data-lucide="clock"></i>
+              <div>
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Viernes: 06:00 - 22:00<br/>Sábados: 08:00 - 14:00</p>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <h4>Email y Web</h4>
+                <p>empresas@getupchile.cl<br/>getupchile.cl</p>
+              </div>
+            </div>
+            
+            <div style="margin-top: 3rem; display: flex; gap: 1rem;">
+              <a href="#" class="btn btn-outline" style="flex: 1;"><i data-lucide="instagram"></i> Instagram</a>
+              <a href="#" class="btn btn-outline" style="flex: 1;"><i data-lucide="linkedin"></i> LinkedIn</a>
+            </div>
+            
+            <!-- WhatsApp Floating/Inline CTA -->
+            <a href="https://wa.me/56988653327" target="_blank" class="btn btn-primary" style="width: 100%; margin-top: 1rem; background-color: #25D366; border: none;">
+              <i data-lucide="message-circle"></i> Chat por WhatsApp (+56 9 8865 3327)
+            </a>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="contact-form-container glass-panel fade-in">
+            <h2>Envíanos un <span>Mensaje</span></h2>
+            <form class="contact-form" onsubmit="event.preventDefault();">
+              <div class="form-group">
+                <label>Nombre Completo</label>
+                <input type="text" class="form-control" required placeholder="Tu nombre">
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" class="form-control" required placeholder="tu@email.com">
+              </div>
+              <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" class="form-control" placeholder="+56 9 XXXX XXXX">
+              </div>
+              <div class="form-group">
+                <label>Motivo de contacto</label>
+                <select class="form-control" required style="appearance: none;">
+                  <option value="" disabled selected>Selecciona una opción...</option>
+                  <option value="gym">Entrenamiento Personalizado</option>
+                  <option value="empresa">Programa Bienestar Corporativo</option>
+                  <option value="otro">Otras consultas</option>
+                </select>
+              </div>
+              <div class="form-group" style="grid-column: 1 / -1;">
+                <label>Mensaje</label>
+                <textarea class="form-control" rows="5" required placeholder="¿En qué te podemos ayudar?"></textarea>
+              </div>
+              <div class="form-group" style="grid-column: 1 / -1; margin-top: 1rem;">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensaje</button>
+              </div>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section" style="padding: 0;">
+      <!-- Embedding a placeholder map for Reñaca, Chile using an iframe -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13386.417066928812!2d-71.55403061611326!3d-32.98782298687796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9689de05ec50b865%3A0xc0c878d6b96e95c1!2sRe%C3%B1aca%2C%20Vi%C3%B1a%20del%20Mar%2C%20Valpara%C3%ADso!5e0!3m2!1ses-419!2scl!4v1717904000000!5m2!1ses-419!2scl" width="100%" height="450" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4 class="logo">GET <span>UP</span></h4>
+            <p>Salud, rendimiento y bienestar para personas y empresas.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Navegación</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/gym.html">Gym</a></li>
+              <li><a href="/companies.html">Empresas</a></li>
+              <li><a href="/podcast.html">Podcast</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 GET UP. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script type="module">
+      import { createIcons, MapPin, Clock, Mail, MessageCircle } from 'lucide';
+      createIcons({ icons: { MapPin, Clock, Mail, MessageCircle } });
+    </script>
+    <style>
+      /* Page Hero Overrides */
+      .page-hero {
+        height: 50vh;
+        background: url('https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?q=80&w=1920&auto=format&fit=crop') center / cover;
+        position: relative;
+        display: flex;
+        align-items: center;
+        padding-top: 80px;
+      }
+      .page-hero-overlay {
+        position: absolute; top:0; left:0; width:100%; height:100%;
+        background: rgba(10,10,10,0.85);
+      }
+      .page-hero-content {
+        position: relative; z-index: 2; text-align: center;
+      }
+      .page-hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+      .page-hero h1 span { color: var(--color-cta-red); }
+      .page-hero p { font-size: 1.2rem; color: var(--color-light-gray); max-width: 600px; margin: 0 auto; }
+
+      /* Contact Grid */
+      .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem; align-items: start; }
+      .contact-info, .contact-form-container { padding: 3rem; }
+      
+      .contact-info h2, .contact-form-container h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+      .contact-info h2 span, .contact-form-container h2 span { color: var(--color-cta-red); }
+      
+      .info-item { display: flex; gap: 1.5rem; margin-bottom: 2rem; }
+      .info-item i { color: var(--color-cta-red); width: 24px; height: 24px; flex-shrink: 0; margin-top: 4px; }
+      .info-item h4 { font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--color-off-white); }
+      .info-item p { color: var(--color-light-gray); font-size: 0.95rem; line-height: 1.5; }
+
+      /* Form */
+      .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+      .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+      .form-group label { font-size: 0.9rem; font-weight: 600; color: var(--color-light-gray); }
+      .form-control {
+        background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.1); padding: 1rem;
+        border-radius: 8px; color: white; font-family: inherit; font-size: 1rem;
+        transition: border-color 0.3s;
+      }
+      .form-control:focus { outline: none; border-color: var(--color-cta-red); }
+      .form-control::placeholder { color: rgba(255,255,255,0.2); }
+      
+      select.form-control option { background: var(--color-dark-gray); color: white; }
+
+      @media (max-width: 992px) {
+        .contact-grid { grid-template-columns: 1fr; }
+        .contact-form { grid-template-columns: 1fr; }
+      }
+    </style>
+  </body>
+</html>

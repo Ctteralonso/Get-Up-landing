@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GET UP | Podcast</title>
+    <meta name="description" content="Escucha el podcast de GET UP. Conversaciones sobre emprendimiento, liderazgo, alto rendimiento, salud y productividad." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="logo">GET <span>UP</span></a>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/gym.html">Gym</a></li>
+          <li><a href="/companies.html">Companies</a></li>
+          <li><a href="/podcast.html" class="active">Podcast</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/gym.html">Gym</a></li>
+        <li><a href="/companies.html">Companies</a></li>
+        <li><a href="/podcast.html">Podcast</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Podcast Hero -->
+    <header class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div style="display: inline-block; padding: 0.5rem 1rem; background: rgba(227, 30, 36, 0.2); color: var(--color-cta-red); border-radius: 20px; font-weight: 800; letter-spacing: 2px; margin-bottom: 1.5rem;" class="fade-in">NUEVO EPISODIO CADA LUNES</div>
+        <h1 class="fade-in">Inspiración para el <br/><span>Alto Rendimiento</span></h1>
+        <p class="fade-in">Conversaciones profundas sobre emprendimiento, liderazgo, salud y productividad con líderes de la industria.</p>
+        
+        <div class="platform-links fade-in" style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
+          <a href="#" class="btn btn-outline" style="border-radius: 30px;"><i data-lucide="headphones"></i> Spotify</a>
+          <a href="#" class="btn btn-outline" style="border-radius: 30px;"><i data-lucide="play-circle"></i> Apple Podcasts</a>
+        </div>
+      </div>
+      <div class="bg-text">PODCAST</div>
+    </header>
+
+    <!-- Featured Episode -->
+    <section class="section featured-episode">
+      <div class="container">
+        <div class="glass-panel fade-in" style="padding: 0; overflow: hidden; display: flex; flex-wrap: wrap;">
+          <div class="featured-image" style="flex: 1; min-width: 300px; background: url('https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop') center / cover; min-height: 400px;"></div>
+          <div class="featured-content" style="flex: 1; padding: 4rem; display: flex; flex-direction: column; justify-content: center;">
+            <div style="color: var(--color-cta-red); font-weight: 600; margin-bottom: 0.5rem;">EPISODIO 42 • DESTACADO</div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Construyendo Resiliencia en el Liderazgo Moderno</h2>
+            <p style="color: var(--color-light-gray); margin-bottom: 2rem; font-size: 1.1rem; line-height: 1.6;">Conversamos con María José Gómez, CEO de TechFlow, sobre cómo los hábitos físicos impactan directamente en la toma de decisiones bajo presión y el éxito empresarial.</p>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+              <button class="btn btn-primary" style="border-radius: 50%; width: 60px; height: 60px; padding: 0;"><i data-lucide="play" style="width: 24px; height: 24px; margin-left: 4px;"></i></button>
+              <div>
+                <strong>Escuchar Ahora</strong>
+                <div style="color: var(--color-light-gray); font-size: 0.9rem;">45 min • Entrevista</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories / Topics -->
+    <section class="section topics" style="padding-top: 0;">
+      <div class="container">
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;" class="fade-in">
+          <span class="topic-tag active">Todos</span>
+          <span class="topic-tag">Emprendimiento</span>
+          <span class="topic-tag">Liderazgo</span>
+          <span class="topic-tag">Alto Rendimiento</span>
+          <span class="topic-tag">Salud</span>
+          <span class="topic-tag">Productividad</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Episodes Grid -->
+    <section class="section episodes-grid-section" style="background-color: var(--color-dark-gray);">
+      <div class="container">
+        <h2 class="section-title fade-in" style="margin-bottom: 3rem; text-align: left;">Últimos <span>Episodios</span></h2>
+        
+        <div class="episodes-grid">
+          <!-- Episode 1 -->
+          <div class="episode-card glass-panel fade-in">
+            <div class="episode-img" style="background-image: url('https://images.unsplash.com/photo-1559523161-0fc0d8b38a7a?q=80&w=600&auto=format&fit=crop');">
+              <div class="play-overlay"><i data-lucide="play"></i></div>
+            </div>
+            <div class="episode-info">
+              <div class="episode-meta">EP 41 • Salud</div>
+              <h3>Hackeando tu sueño para rendir más</h3>
+              <p>El Dr. Andrés Silva nos explica la ciencia detrás del descanso y cómo optimizar nuestras noches.</p>
+              <div class="episode-footer">
+                <span>38 min</span>
+                <a href="#" style="color: var(--color-cta-red); font-weight: 600;">Escuchar <i data-lucide="arrow-right" style="width: 16px; display: inline-block; vertical-align: middle;"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Episode 2 -->
+          <div class="episode-card glass-panel fade-in">
+            <div class="episode-img" style="background-image: url('https://images.unsplash.com/photo-1552581234-26160f608093?q=80&w=600&auto=format&fit=crop');">
+              <div class="play-overlay"><i data-lucide="play"></i></div>
+            </div>
+            <div class="episode-info">
+              <div class="episode-meta">EP 40 • Emprendimiento</div>
+              <h3>De la idea al club privado: La historia de GET UP</h3>
+              <p>Nuestros fundadores revelan los desafíos de crear un modelo de negocio premium en la industria del fitness.</p>
+              <div class="episode-footer">
+                <span>52 min</span>
+                <a href="#" style="color: var(--color-cta-red); font-weight: 600;">Escuchar <i data-lucide="arrow-right" style="width: 16px; display: inline-block; vertical-align: middle;"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Episode 3 -->
+          <div class="episode-card glass-panel fade-in">
+            <div class="episode-img" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600&auto=format&fit=crop');">
+              <div class="play-overlay"><i data-lucide="play"></i></div>
+            </div>
+            <div class="episode-info">
+              <div class="episode-meta">EP 39 • Productividad</div>
+              <h3>Sistemas de trabajo para semanas de 4 días</h3>
+              <p>Cómo estructurar tu agenda y la de tu equipo para lograr más trabajando menos horas.</p>
+              <div class="episode-footer">
+                <span>41 min</span>
+                <a href="#" style="color: var(--color-cta-red); font-weight: 600;">Escuchar <i data-lucide="arrow-right" style="width: 16px; display: inline-block; vertical-align: middle;"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 4rem;">
+          <button class="btn btn-outline">Cargar Más Episodios</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4 class="logo">GET <span>UP</span></h4>
+            <p>Salud, rendimiento y bienestar para personas y empresas.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Navegación</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/gym.html">Gym</a></li>
+              <li><a href="/companies.html">Empresas</a></li>
+              <li><a href="/podcast.html">Podcast</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 GET UP. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script type="module">
+      import { createIcons, Headphones, PlayCircle, Play } from 'lucide';
+      createIcons({ icons: { Headphones, PlayCircle, Play } });
+    </script>
+    <style>
+      /* Page Hero Overrides */
+      .page-hero {
+        height: 65vh;
+        background: url('https://images.unsplash.com/photo-1478737270239-2f02b77fc618?q=80&w=1920&auto=format&fit=crop') center / cover;
+        position: relative;
+        display: flex;
+        align-items: center;
+        padding-top: 80px;
+      }
+      .page-hero-overlay {
+        position: absolute; top:0; left:0; width:100%; height:100%;
+        background: rgba(10,10,10,0.85);
+      }
+      .page-hero-content {
+        position: relative; z-index: 2; text-align: center; max-width: 800px; margin: 0 auto;
+      }
+      .page-hero h1 { font-size: 4rem; margin-bottom: 1rem; }
+      .page-hero h1 span { color: var(--color-off-white); font-weight: 300; }
+      .page-hero p { font-size: 1.2rem; color: var(--color-light-gray); }
+
+      /* Topic Tags */
+      .topic-tag {
+        padding: 0.5rem 1.5rem; border: 1px solid rgba(255,255,255,0.2); border-radius: 30px;
+        color: var(--color-light-gray); cursor: pointer; transition: all 0.3s ease;
+      }
+      .topic-tag:hover, .topic-tag.active {
+        background: var(--color-cta-red); border-color: var(--color-cta-red); color: white;
+      }
+
+      /* Episodes Grid */
+      .episodes-grid {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2.5rem;
+      }
+      .episode-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease; }
+      .episode-card:hover { transform: translateY(-10px); }
+      .episode-card:hover .episode-img { transform: scale(1.05); }
+      
+      .episode-img {
+        height: 220px; background-position: center; background-size: cover;
+        position: relative; transition: transform 0.5s ease;
+      }
+      .play-overlay {
+        position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;
+        opacity: 0; transition: opacity 0.3s ease;
+      }
+      .episode-card:hover .play-overlay { opacity: 1; }
+      .play-overlay i { width: 48px; height: 48px; color: white; background: var(--color-cta-red); border-radius: 50%; padding: 12px; }
+      
+      .episode-info { padding: 2rem; flex: 1; display: flex; flex-direction: column; background: var(--glass-bg); z-index: 2; position: relative; }
+      .episode-meta { color: var(--color-cta-red); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; }
+      .episode-info h3 { font-size: 1.3rem; margin-bottom: 1rem; line-height: 1.4; }
+      .episode-info p { color: var(--color-light-gray); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.5; flex: 1; }
+      
+      .episode-footer {
+        display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 1rem; font-size: 0.9rem; color: var(--color-light-gray);
+      }
+
+      @media (max-width: 768px) {
+        .featured-content { padding: 2rem !important; }
+      }
+    </style>
+  </body>
+</html>

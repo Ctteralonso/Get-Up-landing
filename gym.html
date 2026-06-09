@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GET UP | Entrenamiendo Privado</title>
+    <meta name="description" content="Entrenamiento semi-privado y personalizado en GET UP. Máximo 6 personas por hora. Evaluaciones físicas y mejora de la calidad de vida." />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Navbar (Will be populated by JS or duplicated for simplicity in this pure HTML setup) -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="logo">GET <span>UP</span></a>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/gym.html" class="active">Gym</a></li>
+          <li><a href="/companies.html">Companies</a></li>
+          <li><a href="/podcast.html">Podcast</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/gym.html">Gym</a></li>
+        <li><a href="/companies.html">Companies</a></li>
+        <li><a href="/podcast.html">Podcast</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Gym Hero -->
+    <header class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <h1 class="fade-in">Entrenamiento <br/><span>Personalizado</span></h1>
+        <p class="fade-in">El ambiente perfecto para alcanzar tu máximo potencial. Exclusividad, enfoque y resultados.</p>
+      </div>
+      <div class="bg-text">TRAINING</div>
+    </header>
+
+    <!-- Experience Section -->
+    <section class="section experience">
+      <div class="container">
+        <div class="experience-grid">
+          <div class="experience-text fade-in">
+            <h2>La Experiencia <span>GET UP</span></h2>
+            <p>Creemos que el entrenamiento de calidad requiere atención plena. Por eso, limitamos el acceso a nuestras instalaciones para asegurar que cada socio reciba la atención que merece.</p>
+            
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="users"></i></div>
+              <div>
+                <h4>Máximo 6 personas por hora</h4>
+                <p>Olvídate de esperar por máquinas o de entrenar en espacios abarrotados. Tu hora es tuya.</p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="activity"></i></div>
+              <div>
+                <h4>Evaluaciones Físicas</h4>
+                <p>No adivinamos, medimos. Cada plan comienza con una evaluación biomecánica y de composición corporal.</p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="heart"></i></div>
+              <div>
+                <h4>Salud y Calidad de Vida</h4>
+                <p>Nuestro enfoque no es solo estético; es funcional. Queremos que te muevas mejor, sin dolor y con más energía.</p>
+              </div>
+            </div>
+          </div>
+          <div class="experience-image fade-in">
+             <img src="/images/gym/4.jpg" alt="Entrenamiento Personalizado" class="glass-panel" style="padding: 0; border-radius: 20px;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section class="section memberships" style="background-color: var(--color-dark-gray);">
+      <div class="container">
+        <h2 class="section-title fade-in">Planes de <span>Membresía</span></h2>
+        
+        <div class="pricing-grid">
+          <div class="pricing-card glass-panel fade-in">
+            <h3>Plan Base</h3>
+            <div class="price">2 Días <span>/semana</span></div>
+            <ul>
+              <li><i data-lucide="check"></i> 8 sesiones mensuales</li>
+              <li><i data-lucide="check"></i> Entrenamiento semi-privado</li>
+              <li><i data-lucide="check"></i> Evaluación inicial (1 vez)</li>
+              <li><i data-lucide="check"></i> Acceso a camarines premium</li>
+            </ul>
+            <a href="/contact.html" class="btn btn-outline" style="width: 100%; margin-top: 2rem;">Seleccionar</a>
+          </div>
+          
+          <div class="pricing-card glass-panel featured fade-in" style="border-color: var(--color-cta-red); transform: scale(1.05);">
+            <div class="featured-badge">Recomendado</div>
+            <h3>Plan Élite</h3>
+            <div class="price" style="color: var(--color-cta-red);">3 Días <span>/semana</span></div>
+            <ul>
+              <li><i data-lucide="check"></i> 12 sesiones mensuales</li>
+              <li><i data-lucide="check"></i> Entrenamiento semi-privado</li>
+              <li><i data-lucide="check"></i> Evaluación física trimestral</li>
+              <li><i data-lucide="check"></i> Plan nutricional básico</li>
+              <li><i data-lucide="check"></i> Acceso a camarines premium</li>
+            </ul>
+            <a href="/contact.html" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">Seleccionar</a>
+          </div>
+          
+          <div class="pricing-card glass-panel fade-in">
+            <h3>Plan Premium</h3>
+            <div class="price">Ilimitado</div>
+            <ul>
+              <li><i data-lucide="check"></i> Sesiones ilimitadas</li>
+              <li><i data-lucide="check"></i> Entrenamiento personalizado (1 a 1)</li>
+              <li><i data-lucide="check"></i> Evaluación física mensual</li>
+              <li><i data-lucide="check"></i> Asesoría nutricional completa</li>
+              <li><i data-lucide="check"></i> Acceso a camarines premium</li>
+            </ul>
+            <a href="/contact.html" class="btn btn-outline" style="width: 100%; margin-top: 2rem;">Seleccionar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+      <div class="container">
+        <h2 class="section-title fade-in">Nuestros <span>Socios</span></h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card glass-panel fade-in">
+            <p>"El nivel de exclusividad y el enfoque en mis necesidades específicas no tiene comparación. Entrenar con máximo 5 personas más en la sala me da la tranquilidad de que siempre estoy supervisado."</p>
+            <div class="author">
+              <strong>Diego M.</strong>
+              <span>Emprendedor</span>
+            </div>
+          </div>
+          <div class="testimonial-card glass-panel fade-in">
+            <p>"Vine por dolor de espalda y me quedé por la comunidad. Los profesores son excelentes y las instalaciones son de primer nivel. Un verdadero club de rendimiento."</p>
+            <div class="author">
+              <strong>Carolina R.</strong>
+              <span>Gerente General</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-cta" style="text-align: center; padding-bottom: 8rem;">
+      <div class="container">
+        <div class="glass-panel fade-in" style="padding: 4rem 2rem; background: rgba(227, 30, 36, 0.1); border-color: rgba(227, 30, 36, 0.3);">
+          <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Da el primer paso</h2>
+          <p style="margin-bottom: 2rem; font-size: 1.1rem; color: var(--color-light-gray);">Agenda tu visita de reconocimiento y evaluación inicial. Cupos limitados para garantizar la exclusividad.</p>
+          <a href="/contact.html" class="btn btn-primary btn-large">Agendar Visita</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4 class="logo">GET <span>UP</span></h4>
+            <p>Salud, rendimiento y bienestar para personas y empresas.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Navegación</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/gym.html">Gym</a></li>
+              <li><a href="/companies.html">Empresas</a></li>
+              <li><a href="/podcast.html">Podcast</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 GET UP. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script type="module">
+      import { createIcons, Users, Activity, Heart, Check } from 'lucide';
+      createIcons({ icons: { Users, Activity, Heart, Check } });
+    </script>
+    <style>
+      /* ===== PAGE HERO ===== */
+      .page-hero {
+        height: clamp(50vh, 60vh, 70vh);
+        min-height: 400px;
+        background: url('/images/gym/3.jpg') center / cover;
+        position: relative;
+        display: flex;
+        align-items: center;
+        padding-top: 80px;
+      }
+      .page-hero-overlay {
+        position: absolute; top:0; left:0; width:100%; height:100%;
+        background: rgba(10,10,10,0.8);
+      }
+      .page-hero-content {
+        position: relative; z-index: 2; text-align: center; width: 100%;
+      }
+      .page-hero h1 {
+        font-size: clamp(2rem, 6vw, 4rem);
+        margin-bottom: 1rem;
+      }
+      .page-hero h1 span { color: var(--color-cta-red); }
+      .page-hero p {
+        font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+        color: var(--color-light-gray);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* ===== EXPERIENCE GRID ===== */
+      .experience-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        align-items: center;
+      }
+
+      @media (min-width: 992px) {
+        .experience-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
+      }
+
+      .experience-text h2 {
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        margin-bottom: 1.25rem;
+      }
+      .experience-text h2 span { color: var(--color-cta-red); }
+      .experience-text > p {
+        color: var(--color-light-gray);
+        margin-bottom: 2rem;
+        line-height: 1.6;
+      }
+      
+      .feature-item { display: flex; gap: 1.25rem; margin-bottom: 1.75rem; }
+      .feature-icon {
+        width: 46px; height: 46px;
+        background: rgba(227, 30, 36, 0.1);
+        color: var(--color-cta-red);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        flex-shrink: 0;
+      }
+      .feature-item h4 { margin-bottom: 0.4rem; font-size: 1.1rem; }
+      .feature-item p { color: var(--color-light-gray); font-size: 0.9rem; }
+      
+      .experience-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 20px;
+      }
+
+      /* ===== PRICING ===== */
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        align-items: center;
+        padding: 1rem 0;
+      }
+
+      @media (min-width: 576px) {
+        .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+
+      @media (min-width: 992px) {
+        .pricing-grid {
+          grid-template-columns: repeat(3, 1fr);
+          padding: 2rem 0;
+          gap: 2rem;
+        }
+      }
+
+      .pricing-card { padding: 2.5rem 2rem; text-align: center; position: relative; }
+      .pricing-card h3 { font-size: 1.3rem; margin-bottom: 0.8rem; color: var(--color-light-gray); }
+      .pricing-card .price { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; margin-bottom: 1.5rem; }
+      .pricing-card .price span { font-size: 0.9rem; font-weight: 400; color: var(--color-light-gray); }
+      .pricing-card ul { list-style: none; text-align: left; margin-bottom: 1.5rem; }
+      .pricing-card li { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.8rem; font-size: 0.9rem; }
+      .pricing-card li i { color: var(--color-cta-red); width: 18px; flex-shrink: 0; }
+      .featured-badge {
+        position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+        background: var(--color-cta-red); color: white;
+        padding: 0.25rem 1rem; border-radius: 20px;
+        font-size: 0.75rem; font-weight: 600; text-transform: uppercase; white-space: nowrap;
+      }
+
+      /* On mobile, don't scale the featured card */
+      @media (max-width: 991px) {
+        .pricing-card.featured { transform: scale(1) !important; }
+        /* Make featured span full width on 2-col grid */
+        @media (min-width: 576px) {
+          .pricing-card.featured { grid-column: span 2; max-width: 420px; margin: 0 auto; width: 100%; }
+        }
+      }
+
+      /* ===== TESTIMONIALS ===== */
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .testimonials-grid { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+      }
+
+      .testimonial-card p {
+        font-size: 1rem;
+        font-style: italic;
+        margin-bottom: 1.25rem;
+        line-height: 1.6;
+      }
+      .testimonial-card .author strong { display: block; font-size: 1rem; color: var(--color-cta-red); }
+      .testimonial-card .author span { font-size: 0.9rem; color: var(--color-light-gray); }
+    </style>
+
+  </body>
+</html>
